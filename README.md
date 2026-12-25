@@ -1,16 +1,24 @@
-## Hi there 👋
+# Morning, I'm RapidTurbine56 🪐
 
-<!--
-**RapidTurbine56/RapidTurbine56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer. Writing software, learning in public.
 
-Here are some ideas to get you started:
+> Hey all, I'm a frontend engineer. Writes Java. 💡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Swift` · `Bash` · `Scala` · `Zig` · `C++ & Python` · `Python & PyTorch`
+
+### Spoken languages
+
+- Native Lithuanian, conversational Greek
+
+### Currently
+
+- 🧪 Exploring databases
+- 🔨 Building a side project that keeps growing
+
+### Quick intro
+
+- 💬 Ask me about web performance
+- 🔭 Currently building a data pipeline
+- 🌱 Learning Bulgarian and Croatian
+
+_Always happy to talk shop._
